@@ -1,0 +1,29 @@
+{
+  "name": "IKJ-2027 燃焼試験 2026.12.12",
+  "short_name": "IKJ-2027 燃焼試験",
+  "description": "2026(加太・春)第1回燃焼試験（2026年12月12日）：動画と推力波形の同期再生",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
